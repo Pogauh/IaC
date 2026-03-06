@@ -7,7 +7,7 @@ variable "image_name" {
 variable "container_name" {
   description = "Nom du conteneur Docker"
   type        = string
-  default     = "mon_serveur_web"
+  default     = "nginx"
 }
 
 variable "container_client_name" {
